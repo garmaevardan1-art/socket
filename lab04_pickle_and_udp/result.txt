@@ -1,0 +1,3 @@
+echo {'name': 'alice', 'n': 42}
+
+echo hello udp

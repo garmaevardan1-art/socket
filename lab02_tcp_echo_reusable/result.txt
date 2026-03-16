@@ -1,0 +1,9 @@
+$ winpty python server.py
+server is listening
+new client accepted ('127.0.0.1', 53740)
+received dfsdsfsdfs
+
+$ winpty python client.py
+message (exit to quit): dfsdsfsdfs
+echo dfsdsfsdfs
+message (exit to quit):
